@@ -10,13 +10,13 @@ public class Circle implements Movable {
     }
 
     public Point getCenter(){
-        return this.center;
+        return new Point(this.center);
     }
     public int getRadius(){
         return this.radius;
     }
     public void setCenter(Point p){
-        this.center=p;
+        this.center=new Point(p);
     }
     public void setRadius(int r){
         this.radius=r;
@@ -35,3 +35,4 @@ public class Circle implements Movable {
         center.moveRight(step);
     }
 }
+
